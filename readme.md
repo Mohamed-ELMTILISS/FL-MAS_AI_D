@@ -1,7 +1,3 @@
-Voici le récapitulatif complet de toutes les commandes à lancer dans le terminal, de l'installation au lancement du projet.
-
-Vous pouvez copier-coller ces blocs séquentiellement.
-
 ### 1\. Démarrer l'infrastructure (Docker XMPP)
 
 Assurez-vous d'être à la racine du dossier où se trouve votre fichier `docker-compose.yml`.
